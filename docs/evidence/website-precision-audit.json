@@ -5,22 +5,22 @@
     "selected": 2000,
     "excluded_organisation_numbers": 0,
     "excluded_website_hosts": 0,
-    "registry_rows": 1181786,
-    "registry_rows_with_website_after_exclusion": 114361,
+    "registry_rows": 1181896,
+    "registry_rows_with_website_after_exclusion": 114372,
     "unique_hosts_selected": 2000,
-    "registry_org_sequence_sha256": "0e7ef388a3eb30dac5562f26d8c58e310c7213b4b96c83d36b6761a744f01585"
+    "registry_org_sequence_sha256": "785c500b34c930de104ff595e24fe9874cb898a0eac22f08db4362f9a0f7e34d"
   },
   "audited": 2000,
-  "published": 159,
+  "published": 160,
   "verified": 96,
-  "corroborated": 63,
+  "corroborated": 64,
   "reason_counts": {
-    "no_candidate_reachable": 578,
+    "no_candidate_reachable": 576,
     "insufficient_exact_entity_evidence": 951,
-    "single_token_name_requires_organisation_number": 208,
+    "single_token_name_requires_organisation_number": 209,
     "verified_by_organisation_number": 96,
     "foreign_org_number_on_page": 99,
-    "corroborated_by_name_and_address_or_phone": 63,
+    "corroborated_by_name_and_address_or_phone": 64,
     "parked_or_for_sale_page": 5
   },
   "published_for_hand_review": [
@@ -58,17 +58,6 @@
       "source_url": "https://www.ottestadil.no"
     },
     {
-      "organisation_number": "985828490",
-      "name": "ANNA SZULC PSYKOLOGPRAKSIS",
-      "registry_website": "www.annaszulc.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://www.annaszulc.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "TFELDTS GT 9A, 0253 Oslo\n \nAnna M. Szulc\nAnna Szulc Psykologpraksis\nHuitfeldts gt. 9A\n0253 Oslo\nEpost: psykolog@annaszulc.no\nTlf: 917 92 543\nOrg.nr.: 985828490\nAlt innhold er opphavsrettslig beskyttet. © Anna M. Szulc",
-      "source_url": "https://www.annaszulc.no"
-    },
-    {
       "organisation_number": "916178832",
       "name": "AS STALHEIM HOTEL",
       "registry_website": "www.stalheim.com",
@@ -78,6 +67,17 @@
       "method": "identity_gate_corroborated_v1:registry_website",
       "claim_span": null,
       "source_url": "https://www.stalheim.com"
+    },
+    {
+      "organisation_number": "985828490",
+      "name": "ANNA SZULC PSYKOLOGPRAKSIS",
+      "registry_website": "www.annaszulc.no",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.annaszulc.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "TFELDTS GT 9A, 0253 Oslo\n \nAnna M. Szulc\nAnna Szulc Psykologpraksis\nHuitfeldts gt. 9A\n0253 Oslo\nEpost: psykolog@annaszulc.no\nTlf: 917 92 543\nOrg.nr.: 985828490\nAlt innhold er opphavsrettslig beskyttet. © Anna M. Szulc",
+      "source_url": "https://www.annaszulc.no"
     },
     {
       "organisation_number": "986389180",
@@ -113,6 +113,17 @@
       "source_url": "https://www.foldvik.com"
     },
     {
+      "organisation_number": "932872013",
+      "name": "BYGDAGYM AS",
+      "registry_website": "bygdagym.no",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://bygdagym.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "lgong.\nQR-koden finn du igjen (så lenge du har eit aktivt medlemskap) om du trykker på App i menyen eller lastar ned appen vår.\nBygdagym AS (org. nr. 932872013) er eit dugnadsdrive treningsstudio stifta i 2024. Det er heileigd av Strandvik Bygdautval (org. nr. 999603009). Selskapet har fått oppstartslån frå ",
+      "source_url": "https://bygdagym.no"
+    },
+    {
       "organisation_number": "996310795",
       "name": "AMCAR STRYN",
       "registry_website": "amcarstryn.no",
@@ -133,17 +144,6 @@
       "method": "identity_gate_corroborated_v1:registry_website",
       "claim_span": null,
       "source_url": "https://www.ysst.no"
-    },
-    {
-      "organisation_number": "932872013",
-      "name": "BYGDAGYM AS",
-      "registry_website": "bygdagym.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://bygdagym.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "lgong.\nQR-koden finn du igjen (så lenge du har eit aktivt medlemskap) om du trykker på App i menyen eller lastar ned appen vår.\nBygdagym AS (org. nr. 932872013) er eit dugnadsdrive treningsstudio stifta i 2024. Det er heileigd av Strandvik Bygdautval (org. nr. 999603009). Selskapet har fått oppstartslån frå ",
-      "source_url": "https://bygdagym.no"
     },
     {
       "organisation_number": "981310950",
@@ -190,17 +190,6 @@
       "source_url": "https://www.inoxstudio.no"
     },
     {
-      "organisation_number": "983596428",
-      "name": "ACTA BARN OG UNGE I NORMISJON",
-      "registry_website": "www.acta.as",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://acta.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "er\nBesøksadresse: Holbergs plass 4, 0166 OSLO\nPost- og fakturaadresse: Postboks 7153 St. Olavs plass\n0130 OSLO\nAnnen informasjon\nOrganisasjonsnummer: 983 596 428\nKontonummer, Norge: 3000 15 06877\nIBAN: NO3030001507024\nSWIFT/BIC: SPAVNOBB\nBankens adresse: Sparebanken Sør, Postboks 200, 4662 Kr.sand.",
-      "source_url": "https://www.acta.as"
-    },
-    {
       "organisation_number": "930960640",
       "name": "SAVALEN NATUR OG MILJØ",
       "registry_website": "savalennaturmiljo.no",
@@ -210,6 +199,17 @@
       "method": "identity_gate_verified_v1:registry_website",
       "claim_span": "uks-, jakt og fiske-, andre friluftsinteresser, samt det biologiske mangfoldet i Savalen-regionen skal kunne fungere i et samspill.\nOrganisasjonsnr.: 930960640\nStyret består av:\nBjørn Brendbakken\nThor Dalvang\nLars Engen\nTron Søvik",
       "source_url": "https://savalennaturmiljo.no"
+    },
+    {
+      "organisation_number": "983596428",
+      "name": "ACTA BARN OG UNGE I NORMISJON",
+      "registry_website": "www.acta.as",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://acta.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "er\nBesøksadresse: Holbergs plass 4, 0166 OSLO\nPost- og fakturaadresse: Postboks 7153 St. Olavs plass\n0130 OSLO\nAnnen informasjon\nOrganisasjonsnummer: 983 596 428\nKontonummer, Norge: 3000 15 06877\nIBAN: NO3030001507024\nSWIFT/BIC: SPAVNOBB\nBankens adresse: Sparebanken Sør, Postboks 200, 4662 Kr.sand.",
+      "source_url": "https://www.acta.as"
     },
     {
       "organisation_number": "930591289",
@@ -267,6 +267,17 @@
       "source_url": "https://www.krystallfoto.no"
     },
     {
+      "organisation_number": "983382355",
+      "name": "PETORO AS",
+      "registry_website": "petoro.no",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://petoro.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "rt og kontaktdetaljer.\nBesøksadresse\nØvre Strandgate 124\n4005 Stavanger\nPostadresse\nPostboks 300 Sentrum\n4002 Stavanger\nForetaksregisteret\norg.nr: NO 983 382 355\nKristin Fejerskov Kragseth\nAdministrerende direktør\nFotokreditering: Anne Lise Norheim\nJonny Mæland\nFinansdirektør\nFotokreditering: Anne Lise Norheim",
+      "source_url": "https://petoro.no"
+    },
+    {
       "organisation_number": "994857495",
       "name": "PSYKOLOG TRONDHEIM MARTIN LUND JOHANSEN",
       "registry_website": "www.psykologtrondheim.no",
@@ -287,17 +298,6 @@
       "method": "identity_gate_verified_v1:registry_website",
       "claim_span": "Org. number 979358717",
       "source_url": "https://www.sic-as.no"
-    },
-    {
-      "organisation_number": "983382355",
-      "name": "PETORO AS",
-      "registry_website": "petoro.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://petoro.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "rt og kontaktdetaljer.\nBesøksadresse\nØvre Strandgate 124\n4005 Stavanger\nPostadresse\nPostboks 300 Sentrum\n4002 Stavanger\nForetaksregisteret\norg.nr: NO 983 382 355\nKristin Fejerskov Kragseth\nAdministrerende direktør\nFotokreditering: Anne Lise Norheim\nJonny Mæland\nFinansdirektør\nFotokreditering: Anne Lise Norheim",
-      "source_url": "https://petoro.no"
     },
     {
       "organisation_number": "991628363",
@@ -333,17 +333,6 @@
       "source_url": "https://www.fjellhamarfotball.no"
     },
     {
-      "organisation_number": "948480468",
-      "name": "FOLLDAL ELEKTRO AS",
-      "registry_website": "www.folldalelektro.no",
-      "state": "available",
-      "reason": "corroborated_by_name_and_address_or_phone",
-      "published_url": "https://www.folldalelektro.no/",
-      "method": "identity_gate_corroborated_v1:registry_website",
-      "claim_span": null,
-      "source_url": "https://www.folldalelektro.no"
-    },
-    {
       "organisation_number": "979956061",
       "name": "SENTIO RESEARCH NORGE AS",
       "registry_website": "www.sentio.no",
@@ -353,6 +342,17 @@
       "method": "identity_gate_verified_v1:registry_website",
       "claim_span": "Sentio Research Norge AS\nOrg nr 979 956 061\nMellomila 56\n7018 Trondheim\npost@sentio.no",
       "source_url": "https://www.sentio.no"
+    },
+    {
+      "organisation_number": "948480468",
+      "name": "FOLLDAL ELEKTRO AS",
+      "registry_website": "www.folldalelektro.no",
+      "state": "available",
+      "reason": "corroborated_by_name_and_address_or_phone",
+      "published_url": "https://www.folldalelektro.no/",
+      "method": "identity_gate_corroborated_v1:registry_website",
+      "claim_span": null,
+      "source_url": "https://www.folldalelektro.no"
     },
     {
       "organisation_number": "984075162",
@@ -421,17 +421,6 @@
       "source_url": "https://www.cuboid.no"
     },
     {
-      "organisation_number": "986389008",
-      "name": "BEDRIFT & PERSONALPSYKOLOGI AS",
-      "registry_website": "www.b-p.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://www.b-p.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": ". etasje,\n4612 Kristiansand\n(inngang fra Henrik Wergelandsgate)\nPostadresse:\nBedrift & Personalpsykologi AS\nMarkensgate 37, 4612 Kristiansand\nOrg.nr. 986 389 008",
-      "source_url": "https://www.b-p.no"
-    },
-    {
       "organisation_number": "959682585",
       "name": "ALLER TRAVEL GROUP NORGE AS",
       "registry_website": "allertravel.no",
@@ -441,6 +430,17 @@
       "method": "identity_gate_verified_v1:registry_website",
       "claim_span": "t: info@allertravel.no\nKontortid: kl. 09.00-15.00 alle hverdager\nPostadresse: Aller travel AS, Postboks 1169, Sentrum, 0107 OSLO\nOrganisasjonsnummer: 959 682 585\nAller travel er best på gode opplevelser for eventyrlystne. På våre reiser er det alltid:\n•    Kunnskapsrike, godt voksne reiseledere\n•    Program ti",
       "source_url": "https://allertravel.no"
+    },
+    {
+      "organisation_number": "986389008",
+      "name": "BEDRIFT & PERSONALPSYKOLOGI AS",
+      "registry_website": "www.b-p.no",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.b-p.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": ". etasje,\n4612 Kristiansand\n(inngang fra Henrik Wergelandsgate)\nPostadresse:\nBedrift & Personalpsykologi AS\nMarkensgate 37, 4612 Kristiansand\nOrg.nr. 986 389 008",
+      "source_url": "https://www.b-p.no"
     },
     {
       "organisation_number": "915922058",
@@ -465,17 +465,6 @@
       "source_url": "https://www.handterapi.no"
     },
     {
-      "organisation_number": "931751441",
-      "name": "TOGREJSE.DK NUF",
-      "registry_website": "www.togrejse.dk",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://www.togrejse.dk/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": ".dk ApS | booking@togrejse.dk | Mellemtoftevej 1A, 2500 Valby | CVR: 39187574\nTogrejse.dk - NO | booking@togrejse.dk | Gamle E6, NO-7620 Skogn | ORG: 931751441\nLicensed agency of:",
-      "source_url": "https://www.togrejse.dk"
-    },
-    {
       "organisation_number": "937035403",
       "name": "LILLESTRØM MONTESSORISKOLE AS",
       "registry_website": "lillestrommontessori.no",
@@ -485,6 +474,17 @@
       "method": "identity_gate_verified_v1:registry_website",
       "claim_span": "Her kan du melde din interesse.\nOrg.nr: 937 035 403\nTelefon/SMS: 46688000",
       "source_url": "https://lillestrommontessori.no"
+    },
+    {
+      "organisation_number": "931751441",
+      "name": "TOGREJSE.DK NUF",
+      "registry_website": "www.togrejse.dk",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.togrejse.dk/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": ".dk ApS | booking@togrejse.dk | Mellemtoftevej 1A, 2500 Valby | CVR: 39187574\nTogrejse.dk - NO | booking@togrejse.dk | Gamle E6, NO-7620 Skogn | ORG: 931751441\nLicensed agency of:",
+      "source_url": "https://www.togrejse.dk"
     },
     {
       "organisation_number": "970935754",
@@ -509,17 +509,6 @@
       "source_url": "https://www.byggmestersivertsen.no"
     },
     {
-      "organisation_number": "971275510",
-      "name": "NOAH - FOR DYRS RETTIGHETER",
-      "registry_website": "www.dyrsrettigheter.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://www.dyrsrettigheter.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "NOAH - for dyrs rettigheter\n • Dronningensgate 13, 0152 Oslo \n    Telefon: 22 11 41 63 • register@dyrsrettigheter.no \n    Organisasjonsnummer: 971275510 \n    Kontonr: 7878.05.14336 \n    Personopplysninger og informasjonskapsler (\ncookies\n)",
-      "source_url": "https://www.dyrsrettigheter.no"
-    },
-    {
       "organisation_number": "995079496",
       "name": "LILL FANNY SÆTHER",
       "registry_website": "ther.oslo.no",
@@ -542,15 +531,15 @@
       "source_url": "https://webtoget.no"
     },
     {
-      "organisation_number": "892338892",
-      "name": "KULTURHUSET ELVERHØY",
-      "registry_website": "kulturhusetelverhoy.no",
+      "organisation_number": "971275510",
+      "name": "NOAH - FOR DYRS RETTIGHETER",
+      "registry_website": "www.dyrsrettigheter.no",
       "state": "available",
       "reason": "verified_by_organisation_number",
-      "published_url": "https://www.kulturhusetelverhoy.no/",
+      "published_url": "https://www.dyrsrettigheter.no/",
       "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "top of page\nKontakt oss\nKulturhuset Elverhøy\nKontaktperson:\nIngegerd Holt Brattestå\nAdresse:\nStasjonsveien 4, 3175 Ramnes\nOrganisasjonsnummer:\n892338892\nbottom of page",
-      "source_url": "https://kulturhusetelverhoy.no"
+      "claim_span": "NOAH - for dyrs rettigheter\n • Dronningensgate 13, 0152 Oslo \n    Telefon: 22 11 41 63 • register@dyrsrettigheter.no \n    Organisasjonsnummer: 971275510 \n    Kontonr: 7878.05.14336 \n    Personopplysninger og informasjonskapsler (\ncookies\n)",
+      "source_url": "https://www.dyrsrettigheter.no"
     },
     {
       "organisation_number": "988323349",
@@ -562,6 +551,17 @@
       "method": "identity_gate_corroborated_v1:registry_website",
       "claim_span": null,
       "source_url": "https://www.eggumrevisjon.no"
+    },
+    {
+      "organisation_number": "892338892",
+      "name": "KULTURHUSET ELVERHØY",
+      "registry_website": "kulturhusetelverhoy.no",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.kulturhusetelverhoy.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "top of page\nKontakt oss\nKulturhuset Elverhøy\nKontaktperson:\nIngegerd Holt Brattestå\nAdresse:\nStasjonsveien 4, 3175 Ramnes\nOrganisasjonsnummer:\n892338892\nbottom of page",
+      "source_url": "https://kulturhusetelverhoy.no"
     },
     {
       "organisation_number": "932932318",
@@ -762,17 +762,6 @@
       "source_url": "https://www.bjordal-madsen.no"
     },
     {
-      "organisation_number": "985135282",
-      "name": "TINDE HYTTER AS",
-      "registry_website": "www.tindehytter.no",
-      "state": "available",
-      "reason": "corroborated_by_name_and_address_or_phone",
-      "published_url": "https://www.tindehytter.no/",
-      "method": "identity_gate_corroborated_v1:registry_website",
-      "claim_span": null,
-      "source_url": "https://www.tindehytter.no"
-    },
-    {
       "organisation_number": "982855381",
       "name": "KYSTLAGET SALTA",
       "registry_website": "www.salta.no",
@@ -782,6 +771,17 @@
       "method": "identity_gate_verified_v1:registry_website",
       "claim_span": "Ønsker du å ta kontakt med Salta?\nSend oss gjerne en epost:\nAdresse: Kystlaget Salta, Postboks 685, 8001 Bodø – Org.nr.: 982855381\nDu kan også kontakte styreleder på telefon 90837896.\nSkjemaet er beskyttet av reCAPTCHA for å unngå spam. Google sine personvernregler og vilkår gjel",
       "source_url": "https://www.salta.no"
+    },
+    {
+      "organisation_number": "985135282",
+      "name": "TINDE HYTTER AS",
+      "registry_website": "www.tindehytter.no",
+      "state": "available",
+      "reason": "corroborated_by_name_and_address_or_phone",
+      "published_url": "https://www.tindehytter.no/",
+      "method": "identity_gate_corroborated_v1:registry_website",
+      "claim_span": null,
+      "source_url": "https://www.tindehytter.no"
     },
     {
       "organisation_number": "827442852",
@@ -828,17 +828,6 @@
       "source_url": "https://www.bygdecrew.no"
     },
     {
-      "organisation_number": "937164203",
-      "name": "NORWAVES SYSTEMS AS",
-      "registry_website": "norwaves-systems.com",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://norwaves-systems.com/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "am spanning telecom engineering, delivery and business development — based in Norway and India.\nNorway · India\nOur Team\nNorwaves Systems AS\nOrg. no.: 937 164 203PIC: 865480367\n3420 Lierskogen, Buskerud, Norway\nNorwaves Systems Pvt Ltd\nCIN: U72100TS2025PTC206780\nKhairatabad, Hyderabad – 500004,Telangana, India\n",
-      "source_url": "https://norwaves-systems.com"
-    },
-    {
       "organisation_number": "925519278",
       "name": "JOBB OG FRITID AS",
       "registry_website": "www.jobbogfritid.no",
@@ -848,6 +837,17 @@
       "method": "identity_gate_corroborated_v1:registry_website",
       "claim_span": null,
       "source_url": "https://www.jobbogfritid.no"
+    },
+    {
+      "organisation_number": "937164203",
+      "name": "NORWAVES SYSTEMS AS",
+      "registry_website": "norwaves-systems.com",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://norwaves-systems.com/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "am spanning telecom engineering, delivery and business development — based in Norway and India.\nNorway · India\nOur Team\nNorwaves Systems AS\nOrg. no.: 937 164 203PIC: 865480367\n3420 Lierskogen, Buskerud, Norway\nNorwaves Systems Pvt Ltd\nCIN: U72100TS2025PTC206780\nKhairatabad, Hyderabad – 500004,Telangana, India\n",
+      "source_url": "https://norwaves-systems.com"
     },
     {
       "organisation_number": "971098767",
@@ -927,17 +927,6 @@
       "source_url": "https://www.attend.no"
     },
     {
-      "organisation_number": "927761165",
-      "name": "INNVIK FJORDHOTELL MISJONSHEIMEN AS",
-      "registry_website": "www.innvikfjordhotell.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://www.innvikfjordhotell.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "tne møter, kurs, stemner, leirar m.m.\nHjarteleg velkomen til oss!\nAnna Marie Skogli Vatnamo\nDagleg leiar\nInnvik Fjordhotell Misjonsheimen AS\nOrg.nr.  927 761 165\nAdresse: Gamlevegen 216793 Innvik\nMail: post@innvikfjordhotell.no\nWeb: www.innvikfjordhotell.no\nLokasjon\nHotellet ligg heilt i strandkanten ved fjord",
-      "source_url": "https://www.innvikfjordhotell.no"
-    },
-    {
       "organisation_number": "911749122",
       "name": "KK AUTO AS",
       "registry_website": "www.kkauto.no",
@@ -947,6 +936,28 @@
       "method": "identity_gate_corroborated_v1:registry_website",
       "claim_span": null,
       "source_url": "https://www.kkauto.no"
+    },
+    {
+      "organisation_number": "890396712",
+      "name": "TROLLTINDEN ADVOKATER AS",
+      "registry_website": "www.trolltinden.no",
+      "state": "available",
+      "reason": "corroborated_by_name_and_address_or_phone",
+      "published_url": "https://trolltinden.no/",
+      "method": "identity_gate_corroborated_v1:registry_website",
+      "claim_span": null,
+      "source_url": "https://www.trolltinden.no"
+    },
+    {
+      "organisation_number": "927761165",
+      "name": "INNVIK FJORDHOTELL MISJONSHEIMEN AS",
+      "registry_website": "www.innvikfjordhotell.no",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.innvikfjordhotell.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "tne møter, kurs, stemner, leirar m.m.\nHjarteleg velkomen til oss!\nAnna Marie Skogli Vatnamo\nDagleg leiar\nInnvik Fjordhotell Misjonsheimen AS\nOrg.nr.  927 761 165\nAdresse: Gamlevegen 216793 Innvik\nMail: post@innvikfjordhotell.no\nWeb: www.innvikfjordhotell.no\nLokasjon\nHotellet ligg heilt i strandkanten ved fjord",
+      "source_url": "https://www.innvikfjordhotell.no"
     },
     {
       "organisation_number": "852642262",
@@ -971,17 +982,6 @@
       "source_url": "https://www.sogelaget.no"
     },
     {
-      "organisation_number": "935055229",
-      "name": "SENTER FOR VÆREKRAFT DA",
-      "registry_website": "senterforværekraft.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://www.xn--senterforvrekraft-0rb.no/",
-      "method": "identity_gate_verified_v1:registry_email_domain",
-      "claim_span": "log med interesse, kunnskap og erfaring om nærværs- og kroppsorientert metoder for å leve et rikere og dypere liv.\nSenter for værekraft DA\nOrg.nummer 935 055 229",
-      "source_url": "https://vaerekraft.as/"
-    },
-    {
       "organisation_number": "885621252",
       "name": "EIKA BOLIGKREDITT AS",
       "registry_website": "www.eikbol.no",
@@ -991,6 +991,17 @@
       "method": "identity_gate_corroborated_v1:registry_website",
       "claim_span": null,
       "source_url": "https://www.eikbol.no"
+    },
+    {
+      "organisation_number": "935055229",
+      "name": "SENTER FOR VÆREKRAFT DA",
+      "registry_website": "senterforværekraft.no",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.xn--senterforvrekraft-0rb.no/",
+      "method": "identity_gate_verified_v1:registry_email_domain",
+      "claim_span": "log med interesse, kunnskap og erfaring om nærværs- og kroppsorientert metoder for å leve et rikere og dypere liv.\nSenter for værekraft DA\nOrg.nummer 935 055 229",
+      "source_url": "https://vaerekraft.as/"
     },
     {
       "organisation_number": "932963310",
@@ -1015,17 +1026,6 @@
       "source_url": "https://www.fagforbundet.no/fagforeninger/telemark/avd024/"
     },
     {
-      "organisation_number": "992114169",
-      "name": "BANKGÅRDEN LEGEKONTOR AS",
-      "registry_website": "banklege.no/",
-      "state": "available",
-      "reason": "corroborated_by_name_and_address_or_phone",
-      "published_url": "https://www.banklege.no/",
-      "method": "identity_gate_corroborated_v1:registry_website",
-      "claim_span": null,
-      "source_url": "https://banklege.no/"
-    },
-    {
       "organisation_number": "874247502",
       "name": "STAVANGER SYMFONIORKESTER STIFTELSE",
       "registry_website": "www.sso.no",
@@ -1035,6 +1035,17 @@
       "method": "identity_gate_verified_v1:registry_website",
       "claim_span": "anger Symfoniorkester bruker elektronisk fakturabehandling for alle inngående faktura. Vi foretrekker derfor EHF-faktura. Vårt organisasjonsnummer er 874 247 502. Dersom du ikke har mulighet for å sende elektronisk faktura, kan du sende faktura i PDF-format til: stavangersymfoniorkester@ebilag.com\nKontaktperso",
       "source_url": "https://www.sso.no"
+    },
+    {
+      "organisation_number": "992114169",
+      "name": "BANKGÅRDEN LEGEKONTOR AS",
+      "registry_website": "banklege.no/",
+      "state": "available",
+      "reason": "corroborated_by_name_and_address_or_phone",
+      "published_url": "https://www.banklege.no/",
+      "method": "identity_gate_corroborated_v1:registry_website",
+      "claim_span": null,
+      "source_url": "https://banklege.no/"
     },
     {
       "organisation_number": "992453605",
@@ -1059,6 +1070,17 @@
       "source_url": "https://www.totalrorservice.no"
     },
     {
+      "organisation_number": "916086830",
+      "name": "FOLIERING & DETAILING SENTER AS",
+      "registry_website": "www.fds.as",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.fds.as/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "Foliering & Detailing Senter AS\nOrg.nr. 916 086 830\nAdresse\nMicheletveien 54\n1053 Oslo\nÅpningstider\nMa-fre:  09-17\nLør: 10-14\nSøn: Etter avtale.",
+      "source_url": "https://www.fds.as"
+    },
+    {
       "organisation_number": "921173938",
       "name": "ADVOKAT CAMILLA SOLBAKKEN AS",
       "registry_website": "www.grimmeradvo.no",
@@ -1081,15 +1103,26 @@
       "source_url": "https://www.el-c.no"
     },
     {
-      "organisation_number": "916086830",
-      "name": "FOLIERING & DETAILING SENTER AS",
-      "registry_website": "www.fds.as",
+      "organisation_number": "925145645",
+      "name": "UTVENDIG RENHOLD AS",
+      "registry_website": "utvendigrenhold.no",
       "state": "available",
       "reason": "verified_by_organisation_number",
-      "published_url": "https://www.fds.as/",
+      "published_url": "https://utvendigrenhold.no/",
       "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "Foliering & Detailing Senter AS\nOrg.nr. 916 086 830\nAdresse\nMicheletveien 54\n1053 Oslo\nÅpningstider\nMa-fre:  09-17\nLør: 10-14\nSøn: Etter avtale.",
-      "source_url": "https://www.fds.as"
+      "claim_span": "land, Sørlandet, Drammen og Vestfold, Oslo, Bergen, Innlandet, Østfold og Trondheim.\nBe om tilbud\nKontaktinformasjon for Utvendig Renhold AS.\nOrg.nr. 925 145 645 MVA\nFinn avdelingslederen i ditt område.\nFor regnskap, ledelse og drift.",
+      "source_url": "https://utvendigrenhold.no"
+    },
+    {
+      "organisation_number": "984027109",
+      "name": "BERGEN SQUASH KLUBB",
+      "registry_website": "bergensquashklubb.no/",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://bergensquashklubb.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "UBB? Grasrotandelen gir deg som spiller mulighet til å bestemme hvem som skal motta noe av overskuddet til Norsk Tipping. Vårt organisasjonsnummer er 984027109.",
+      "source_url": "https://bergensquashklubb.no/"
     },
     {
       "organisation_number": "928251985",
@@ -1114,39 +1147,6 @@
       "source_url": "https://www.sunnaas.no/"
     },
     {
-      "organisation_number": "984027109",
-      "name": "BERGEN SQUASH KLUBB",
-      "registry_website": "bergensquashklubb.no/",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://bergensquashklubb.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "UBB? Grasrotandelen gir deg som spiller mulighet til å bestemme hvem som skal motta noe av overskuddet til Norsk Tipping. Vårt organisasjonsnummer er 984027109.",
-      "source_url": "https://bergensquashklubb.no/"
-    },
-    {
-      "organisation_number": "925145645",
-      "name": "UTVENDIG RENHOLD AS",
-      "registry_website": "utvendigrenhold.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://utvendigrenhold.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "land, Sørlandet, Drammen og Vestfold, Oslo, Bergen, Innlandet, Østfold og Trondheim.\nBe om tilbud\nKontaktinformasjon for Utvendig Renhold AS.\nOrg.nr. 925 145 645 MVA\nFinn avdelingslederen i ditt område.\nFor regnskap, ledelse og drift.",
-      "source_url": "https://utvendigrenhold.no"
-    },
-    {
-      "organisation_number": "991434585",
-      "name": "AKTIV KJØLING AS",
-      "registry_website": "www.akv.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://aktiv-kjoling.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "jektering, salg, montasje, service og vedlikehold\n- Faglært servicepersonell\n- Godkjent lærebedrift\n- F-gass-sertifikat\n- Varmearbeider\n- HMS\nOrg.nr. 991 434 585\nSertifikater og utmerkelser\nTrykk på et dokument for å se det i full størrelse.\nMedlem av\nVårt team\nTa gjerne kontakt med oss.\n- Christer NilsenDagli",
-      "source_url": "https://www.akv.no"
-    },
-    {
       "organisation_number": "912550206",
       "name": "KELDA DYNAMICS AS",
       "registry_website": "www.kelda.no",
@@ -1156,17 +1156,6 @@
       "method": "identity_gate_verified_v1:registry_website",
       "claim_span": "ease contact us via email. We aim to respond to all inquiries within 24-48 hours.\nKelda Dynamics AS\nKammerherreløkka 5,\n3916 Porsgrunn\nNorway\nReg.no: 912 550 206MVA\n                                \n                                                                \n                                                ",
       "source_url": "https://www.kelda.no"
-    },
-    {
-      "organisation_number": "996222160",
-      "name": "MYRA BLOMST AS",
-      "registry_website": "www.myrablomst.no",
-      "state": "available",
-      "reason": "corroborated_by_name_and_address_or_phone",
-      "published_url": "https://www.myrablomst.no/",
-      "method": "identity_gate_corroborated_v1:registry_website",
-      "claim_span": null,
-      "source_url": "https://www.myrablomst.no"
     },
     {
       "organisation_number": "945855185",
@@ -1180,15 +1169,15 @@
       "source_url": "https://www.osterlie.no"
     },
     {
-      "organisation_number": "945431962",
-      "name": "NORRØNAFLY PROPELLER & NDT AS",
-      "registry_website": "www.norronafly.com",
+      "organisation_number": "991434585",
+      "name": "AKTIV KJØLING AS",
+      "registry_website": "www.akv.no",
       "state": "available",
       "reason": "verified_by_organisation_number",
-      "published_url": "https://www.norronafly.com/",
+      "published_url": "https://aktiv-kjoling.no/",
       "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "Contact information\nPostal Address\nPO.Box 104 Furuset, 1001 Oslo\nOrg / VAT No: 945 431 962\nPhone number:\n+47 67 53 90 66\nFor NDT or AOG: +47 97 00 40 20\nFor ERP requests outside normal office hours\nplease call +47 412 53 385\nFor advice, sup",
-      "source_url": "https://www.norronafly.com"
+      "claim_span": "jektering, salg, montasje, service og vedlikehold\n- Faglært servicepersonell\n- Godkjent lærebedrift\n- F-gass-sertifikat\n- Varmearbeider\n- HMS\nOrg.nr. 991 434 585\nSertifikater og utmerkelser\nTrykk på et dokument for å se det i full størrelse.\nMedlem av\nVårt team\nTa gjerne kontakt med oss.\n- Christer NilsenDagli",
+      "source_url": "https://www.akv.no"
     },
     {
       "organisation_number": "914787424",
@@ -1200,6 +1189,28 @@
       "method": "identity_gate_verified_v1:registry_website",
       "claim_span": "Organisasjonsnummer:\n914787424",
       "source_url": "https://www.veldedighetscompagniet.no"
+    },
+    {
+      "organisation_number": "996222160",
+      "name": "MYRA BLOMST AS",
+      "registry_website": "www.myrablomst.no",
+      "state": "available",
+      "reason": "corroborated_by_name_and_address_or_phone",
+      "published_url": "https://www.myrablomst.no/",
+      "method": "identity_gate_corroborated_v1:registry_website",
+      "claim_span": null,
+      "source_url": "https://www.myrablomst.no"
+    },
+    {
+      "organisation_number": "945431962",
+      "name": "NORRØNAFLY PROPELLER & NDT AS",
+      "registry_website": "www.norronafly.com",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.norronafly.com/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "Contact information\nPostal Address\nPO.Box 104 Furuset, 1001 Oslo\nOrg / VAT No: 945 431 962\nPhone number:\n+47 67 53 90 66\nFor NDT or AOG: +47 97 00 40 20\nFor ERP requests outside normal office hours\nplease call +47 412 53 385\nFor advice, sup",
+      "source_url": "https://www.norronafly.com"
     },
     {
       "organisation_number": "929460898",
@@ -1224,17 +1235,6 @@
       "source_url": "https://www.norskschaeferhundoslo.com"
     },
     {
-      "organisation_number": "957640672",
-      "name": "VINNES BARNEHAGE SA",
-      "registry_website": "www.vinnesbarnehage.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://vinnesbarnehage.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "lige kontakten ved levering og henting. Ta kontakt med avdelingen hvis du trenger hjelp til å komme i gang.\nVinnes barnehage SA · Organisasjonsnummer 957 640 672",
-      "source_url": "https://www.vinnesbarnehage.no"
-    },
-    {
       "organisation_number": "914139570",
       "name": "NORSK OMBRUK AS",
       "registry_website": "www.norskombruk.no",
@@ -1246,17 +1246,6 @@
       "source_url": "https://www.norskombruk.no"
     },
     {
-      "organisation_number": "847353732",
-      "name": "INSTITUTT FOR FREDSFORSKNING STI",
-      "registry_website": "www.prio.org",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://www.prio.org/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "requirements for both methods follow below.\nEHF invoices\nThe address for invoices on EHF-format is Institutt for Fredsforskning, organisation number: 847353732.\nIf a vendor does not have in place its own system for issuing invoices on the EHF-format, it is possible to benefit from services available at a num",
-      "source_url": "https://www.prio.org"
-    },
-    {
       "organisation_number": "989371770",
       "name": "GRENLANDGRUPPEN AV NORSK RADIO RELÆ LIGA",
       "registry_website": "www.la1g.no",
@@ -1266,6 +1255,17 @@
       "method": "identity_gate_verified_v1:registry_website",
       "claim_span": "Grenlandgruppen av NRRL\nOrg.nr: 989 371 770\nVIPPS-nummer: 505329\nKontonummer: 2610 26 29905\nGrenlandgruppens formål:\nGrenlandgruppen av Norsk Radio Relæ Liga er en sammenslutning av personer me",
       "source_url": "https://www.la1g.no"
+    },
+    {
+      "organisation_number": "847353732",
+      "name": "INSTITUTT FOR FREDSFORSKNING STI",
+      "registry_website": "www.prio.org",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.prio.org/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "requirements for both methods follow below.\nEHF invoices\nThe address for invoices on EHF-format is Institutt for Fredsforskning, organisation number: 847353732.\nIf a vendor does not have in place its own system for issuing invoices on the EHF-format, it is possible to benefit from services available at a num",
+      "source_url": "https://www.prio.org"
     },
     {
       "organisation_number": "983105475",
@@ -1290,17 +1290,6 @@
       "source_url": "https://www.codex.no"
     },
     {
-      "organisation_number": "886181132",
-      "name": "WULFF & CO AS",
-      "registry_website": "www.norfrost.no",
-      "state": "available",
-      "reason": "corroborated_by_name_and_address_or_phone",
-      "published_url": "https://wulffco.no/",
-      "method": "identity_gate_corroborated_v1:registry_website",
-      "claim_span": null,
-      "source_url": "https://www.norfrost.no"
-    },
-    {
       "organisation_number": "871340692",
       "name": "IDRETTSRÅDET STAVANGER",
       "registry_website": "www.idrettsraadet.no",
@@ -1310,6 +1299,17 @@
       "method": "identity_gate_corroborated_v1:registry_website",
       "claim_span": null,
       "source_url": "https://www.idrettsraadet.no"
+    },
+    {
+      "organisation_number": "886181132",
+      "name": "WULFF & CO AS",
+      "registry_website": "www.norfrost.no",
+      "state": "available",
+      "reason": "corroborated_by_name_and_address_or_phone",
+      "published_url": "https://wulffco.no/",
+      "method": "identity_gate_corroborated_v1:registry_website",
+      "claim_span": null,
+      "source_url": "https://www.norfrost.no"
     },
     {
       "organisation_number": "913983114",
@@ -1323,17 +1323,6 @@
       "source_url": "https://www.theaandenaes.com"
     },
     {
-      "organisation_number": "982075467",
-      "name": "BØNES BASKETBALLKLUBB",
-      "registry_website": "www.bonesbasket.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://www.bonesbasket.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "Klubbens adresse\nHjemmebane: Bønes Arena, Bønesberget 1\nPostadresse: Bønesskogen 282, 5154 Bønes\nE-post: [email protected]\nOrganisasjonsnummer: 982 075 467",
-      "source_url": "https://www.bonesbasket.no"
-    },
-    {
       "organisation_number": "914312442",
       "name": "DEVOLD CONSULTING BERGEN AS",
       "registry_website": "www.devoldconsulting.no",
@@ -1343,6 +1332,17 @@
       "method": "identity_gate_corroborated_v1:registry_website",
       "claim_span": null,
       "source_url": "https://www.devoldconsulting.no"
+    },
+    {
+      "organisation_number": "982075467",
+      "name": "BØNES BASKETBALLKLUBB",
+      "registry_website": "www.bonesbasket.no",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.bonesbasket.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "Klubbens adresse\nHjemmebane: Bønes Arena, Bønesberget 1\nPostadresse: Bønesskogen 282, 5154 Bønes\nE-post: [email protected]\nOrganisasjonsnummer: 982 075 467",
+      "source_url": "https://www.bonesbasket.no"
     },
     {
       "organisation_number": "944716904",
@@ -1367,17 +1367,6 @@
       "source_url": "https://www.oslomisjonskirke.no"
     },
     {
-      "organisation_number": "992888407",
-      "name": "FÜRSTVEIEN BOLIGSAMEIE",
-      "registry_website": "www.furstveien.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://www.furstveien.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "Nøkkelopplysninger og dokumenter\nFaktura informasjon\nFakturaer skal sendes elektronisk på EHF-format. Organisasjonsnummer: 992888407.\nLeverandører som foreløpig ikke kan sende i EHF-format, kan sende i PDF-format til e-postadressen fakturamottak@obos.no.\nFürstveien Boligsameie v/OE",
-      "source_url": "https://www.furstveien.no"
-    },
-    {
       "organisation_number": "834785862",
       "name": "AARHUS UNIVERSITET",
       "registry_website": "www.au.dk/",
@@ -1387,6 +1376,17 @@
       "method": "identity_gate_corroborated_v1:registry_website",
       "claim_span": null,
       "source_url": "https://www.au.dk/"
+    },
+    {
+      "organisation_number": "992888407",
+      "name": "FÜRSTVEIEN BOLIGSAMEIE",
+      "registry_website": "www.furstveien.no",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.furstveien.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "Nøkkelopplysninger og dokumenter\nFaktura informasjon\nFakturaer skal sendes elektronisk på EHF-format. Organisasjonsnummer: 992888407.\nLeverandører som foreløpig ikke kan sende i EHF-format, kan sende i PDF-format til e-postadressen fakturamottak@obos.no.\nFürstveien Boligsameie v/OE",
+      "source_url": "https://www.furstveien.no"
     },
     {
       "organisation_number": "983882633",
@@ -1464,6 +1464,17 @@
       "method": "identity_gate_corroborated_v1:registry_website",
       "claim_span": null,
       "source_url": "https://WWW.HJELPIS.NO"
+    },
+    {
+      "organisation_number": "890280862",
+      "name": "SNUSEXPRESS I NORGE AS",
+      "registry_website": "snusexpress.no",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.snusexpress.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": " ikke med å ta kontakt på e-post.\nE-post: [email protected]\nPostadresse: c/o Nettvarehotellet AS, Lundebyveien 5, N-1878 HÆRLAND\nOrganisasjonsnummer: 890280862",
+      "source_url": "https://snusexpress.no"
     },
     {
       "organisation_number": "935647584",
@@ -1565,17 +1576,6 @@
       "source_url": "https://oslo-rentals.webnode.page"
     },
     {
-      "organisation_number": "971169486",
-      "name": "MIDT-NORSK BLOMSTERENGFRØ ANS",
-      "registry_website": "blomsterengfro.no",
-      "state": "available",
-      "reason": "corroborated_by_name_and_address_or_phone",
-      "published_url": "https://www.blomsterengfro.no/",
-      "method": "identity_gate_corroborated_v1:registry_website",
-      "claim_span": null,
-      "source_url": "https://blomsterengfro.no"
-    },
-    {
       "organisation_number": "961099013",
       "name": "NAMSOS FRITID AS",
       "registry_website": "www.namsosfritid.no",
@@ -1585,6 +1585,17 @@
       "method": "identity_gate_verified_v1:registry_website",
       "claim_span": "g: 08:00 - 16:00\nTorsdag: 08:00 - 16:00\nFredag 08:00 - 16:00\nLørdag Stengt\nSøndag Stengt\nPost-/leverings- og faktureringsadresse\nFakturaadresse: EHF: 961 099 013\nPostadresse: Namsos Fritid AS, Sivavegen 10, 7820 Spillum\nLeveringsadresse: Namsos Fritid AS, Sivavegen 10, 7820 Spillum (varemottak bak bygget)\nBesø",
       "source_url": "https://www.namsosfritid.no"
+    },
+    {
+      "organisation_number": "971169486",
+      "name": "MIDT-NORSK BLOMSTERENGFRØ ANS",
+      "registry_website": "blomsterengfro.no",
+      "state": "available",
+      "reason": "corroborated_by_name_and_address_or_phone",
+      "published_url": "https://www.blomsterengfro.no/",
+      "method": "identity_gate_corroborated_v1:registry_website",
+      "claim_span": null,
+      "source_url": "https://blomsterengfro.no"
     },
     {
       "organisation_number": "922043752",
@@ -1620,6 +1631,17 @@
       "source_url": "https://www.tekna.no/stavanger"
     },
     {
+      "organisation_number": "930363731",
+      "name": "SØRLANDSSJOKOLADE AS",
+      "registry_website": "sorlandssjokolade.no",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.sorlandssjokolade.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "ekt til deg selv, som gave eller til en spesiell anledning. Takk for at du støtter små produsenter 🤎 Organisk · Håndlaget · Renvare\nFirmainfo:\nOrgnr: 930 363 731MVA\nAdresse: Solheimslien 32\n5056 Bergen",
+      "source_url": "https://sorlandssjokolade.no"
+    },
+    {
       "organisation_number": "971303379",
       "name": "GAUSDAL HISTORIELAG",
       "registry_website": "gausdalhistorielag.no",
@@ -1640,17 +1662,6 @@
       "method": "identity_gate_corroborated_v1:registry_website",
       "claim_span": null,
       "source_url": "https://www.froyland.no"
-    },
-    {
-      "organisation_number": "987766670",
-      "name": "SGI COMPLIANCE AS",
-      "registry_website": "www.sgicompliance.no",
-      "state": "available",
-      "reason": "corroborated_by_name_and_address_or_phone",
-      "published_url": "https://sgicompliance.no/",
-      "method": "identity_gate_corroborated_v1:registry_website",
-      "claim_span": null,
-      "source_url": "https://www.sgicompliance.no"
     },
     {
       "organisation_number": "980381587",
@@ -1686,15 +1697,15 @@
       "source_url": "https://www.forsvarfolkeretten.no/"
     },
     {
-      "organisation_number": "930363731",
-      "name": "SØRLANDSSJOKOLADE AS",
-      "registry_website": "sorlandssjokolade.no",
+      "organisation_number": "987766670",
+      "name": "SGI COMPLIANCE AS",
+      "registry_website": "www.sgicompliance.no",
       "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://www.sorlandssjokolade.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "ekt til deg selv, som gave eller til en spesiell anledning. Takk for at du støtter små produsenter 🤎 Organisk · Håndlaget · Renvare\nFirmainfo:\nOrgnr: 930 363 731MVA\nAdresse: Solheimslien 32\n5056 Bergen",
-      "source_url": "https://sorlandssjokolade.no"
+      "reason": "corroborated_by_name_and_address_or_phone",
+      "published_url": "https://sgicompliance.no/",
+      "method": "identity_gate_corroborated_v1:registry_website",
+      "claim_span": null,
+      "source_url": "https://www.sgicompliance.no"
     },
     {
       "organisation_number": "913027922",
@@ -1730,17 +1741,6 @@
       "source_url": "https://www.linella.no"
     },
     {
-      "organisation_number": "915276741",
-      "name": "LYR DESIGN AS",
-      "registry_website": "www.lyrdesign.no",
-      "state": "available",
-      "reason": "verified_by_organisation_number",
-      "published_url": "https://www.lyrdesign.no/",
-      "method": "identity_gate_verified_v1:registry_website",
-      "claim_span": "ller chat, vedrørende bytte, retur eller generelle spørsmål\nLYR Design AS\nLennsmansvegen 9\n3732 Skien\nInstagram Facebook | post@lyrdesign.no\nOrg. nr: 915 276 741 MVA",
-      "source_url": "https://www.lyrdesign.no"
-    },
-    {
       "organisation_number": "975487652",
       "name": "PINSEKIRKA FLEKKEFJORD",
       "registry_website": "www.pinsekirka.com",
@@ -1750,6 +1750,17 @@
       "method": "identity_gate_corroborated_v1:registry_website",
       "claim_span": null,
       "source_url": "https://www.pinsekirka.com"
+    },
+    {
+      "organisation_number": "915276741",
+      "name": "LYR DESIGN AS",
+      "registry_website": "www.lyrdesign.no",
+      "state": "available",
+      "reason": "verified_by_organisation_number",
+      "published_url": "https://www.lyrdesign.no/",
+      "method": "identity_gate_verified_v1:registry_website",
+      "claim_span": "ller chat, vedrørende bytte, retur eller generelle spørsmål\nLYR Design AS\nLennsmansvegen 9\n3732 Skien\nInstagram Facebook | post@lyrdesign.no\nOrg. nr: 915 276 741 MVA",
+      "source_url": "https://www.lyrdesign.no"
     },
     {
       "organisation_number": "994606549",
